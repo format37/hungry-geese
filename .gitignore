@@ -1,0 +1,7 @@
+archive/
+__pycache__/
+*.pyc
+logs/*.log
+models/*.pth
+submission.py
+.claude/
